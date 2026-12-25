@@ -4,7 +4,7 @@
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white) ![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white) ![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black) ![BigQuery](https://img.shields.io/badge/BigQuery-4285F4?style=for-the-badge&logo=googlebigquery&logoColor=white) ![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white) ![ETL](https://img.shields.io/badge/ETL-Pipelines-2E8B57?style=for-the-badge) ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 
-I build data pipelines and turn data into clear, decision-ready insights. I am currently a **Data Engineering Intern at SWYNEX**, working on data profiling, data quality validation, incremental ETL, warehouse validation and pipeline recovery. My focus is reliable data: checking it ✅, cleaning it 🧹, moving it safely 🔄, and presenting it so business teams can act on it 📊.
+I build data pipelines and turn data into clear, decision-ready insights. I completed a project-based **Data Engineering internship at SWYNEX**, covering data profiling, data quality validation, incremental ETL, warehouse validation and pipeline recovery. My focus is reliable data: checking it ✅, cleaning it 🧹, moving it safely 🔄, and presenting it so business teams can act on it 📊.
 
 ---
 
@@ -38,7 +38,7 @@ I build data pipelines and turn data into clear, decision-ready insights. I am c
 | [🛒 E-Commerce Analytics (Target Brazil)](https://github.com/mathiha-amreen-mu-data/Sql-Data-Analysis-Project) | Orders, revenue, customers, sellers, delivery & payments analysis with insights | SQL · BigQuery |
 | [📊 Superstore Sales Dashboard](https://github.com/mathiha-amreen-mu-data/superstore-sales-dashboard) | Revenue, profit, regions, categories & customer segments dashboard | Power BI · Excel |
 
-### 🧠 Data & AI
+### 🧠 Data & AI / ML
 
 | Project | What it does | Tools |
 |---------|--------------|-------|
@@ -49,10 +49,7 @@ I build data pipelines and turn data into clear, decision-ready insights. I am c
 
 ## 🏢 SWYNEX internship work
 
-- 🔍 [Source data profiling & data quality](https://github.com/mathiha-amreen-mu-data/SWYNEX-Profile-source-data-amreen) — Python/Pandas profiling with documented findings
-- 🔄 [Incremental retail ETL](https://github.com/mathiha-amreen-mu-data/SWYNEX-Retail-ETL-Task2-amreen) — watermark tracking, upserts and validation
-- 🏭 [Warehouse table validation](https://github.com/mathiha-amreen-mu-data/SWYNEX-Validate-warehouse-tables-amreen) — data quality checks and incremental replay testing
-- 🛟 [Retail ETL pipeline recovery](https://github.com/mathiha-amreen-mu-data/SWYNEX-Document-pipeline-recovery) — partial-run recovery, late-arriving events and checkpoints
+- 🏢 [SWYNEX Data Engineering Internship](https://github.com/mathiha-amreen-mu-data/swynex-data-engineering-internship) — completed one-month project-based internship covering source data profiling, incremental retail ETL, warehouse validation and pipeline recovery; certificate and recommendation letter received
 
 ---
 
